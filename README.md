@@ -16,5 +16,11 @@ npm install --no-save youtube-transcript youtube-transcript-plus youtube-caption
 A transcript counts as arrived when it holds at least 80 characters. The eight videos all have English captions. They run from
 19 seconds to 15 minutes, and from 23 views to more than a billion.
 
+To read one video's captions without any code, paste its link at
+[suprsonic.ai/youtube-transcript](https://suprsonic.ai/youtube-transcript?utm_source=transcripts-measured&utm_medium=github).
+For a channel or a playlist,
+[pick its videos](https://suprsonic.ai/youtube-channel-transcripts?utm_source=transcripts-measured&utm_medium=github) and
+save the transcripts as one file.
+
 Made by [Suprsonic](https://suprsonic.ai/?utm_source=transcripts-measured&utm_medium=github), whose paid API is measured beside
 the free tools (`tests/hosted.mjs`). Not affiliated with YouTube or the makers of the tools. MIT license.
