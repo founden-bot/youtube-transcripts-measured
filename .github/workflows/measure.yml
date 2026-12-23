@@ -1,0 +1,45 @@
+# YouTube captions from eight cloud machines, each with an address of its own: six free tools, and one hosted API.
+name: Transcripts, measured
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  free:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        machine: [1, 2, 3, 4, 5, 6, 7, 8]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: pip install -q youtube-transcript-api "yt-dlp[default]"
+      - run: npm install --silent --no-save youtube-transcript youtube-transcript-plus youtube-caption-extractor youtubei.js
+      - name: The Python tools
+        run: python tests/python.py
+      - name: The Node packages
+        if: always()
+        run: node tests/node.mjs
+
+  # It asks YouTube from its own addresses, so one machine is enough: which one asks changes nothing.
+  hosted:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: node tests/hosted.mjs
+        env:
+          SUPRSONIC_API_KEY: ${{ secrets.SUPRSONIC_API_KEY }}
