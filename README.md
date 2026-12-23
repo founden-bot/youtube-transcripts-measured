@@ -24,5 +24,7 @@ save the transcripts as one file.
 
 For Python code already written for `youtube-transcript-api`, [youtube-transcript-api-suprsonic](https://pypi.org/project/youtube-transcript-api-suprsonic/) is a one-line import swap (`from youtube_transcript_api_suprsonic import YouTubeTranscriptApi`) with optional free-first fallback.
 
+For Node.js / TypeScript code already written for `youtube-transcript` or `youtube-transcript-plus`, [youtube-transcript-suprsonic](https://www.npmjs.com/package/youtube-transcript-suprsonic) is a zero-dependency one-line import swap (`import { YoutubeTranscript } from "youtube-transcript-suprsonic"`) with optional free-first fallback.
+
 Made by [Suprsonic](https://suprsonic.ai/?utm_source=transcripts-measured&utm_medium=github), whose paid API is measured beside
 the free tools (`tests/hosted.mjs`). Not affiliated with YouTube or the makers of the tools. MIT license.
