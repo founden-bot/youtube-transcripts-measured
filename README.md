@@ -26,5 +26,9 @@ For Python code already written for `youtube-transcript-api`, [youtube-transcrip
 
 For Node.js / TypeScript code already written for `youtube-transcript` or `youtube-transcript-plus`, [youtube-transcript-suprsonic](https://www.npmjs.com/package/youtube-transcript-suprsonic) is a zero-dependency one-line import swap (`import { YoutubeTranscript } from "youtube-transcript-suprsonic"`) with optional free-first fallback.
 
+Code written for `youtube-caption-extractor` has [youtube-caption-extractor-suprsonic](https://www.npmjs.com/package/youtube-caption-extractor-suprsonic), with the same `getSubtitles` and `getVideoDetails`.
+
+For PHP and Laravel code written for `mrmysql/youtube-transcript`, [suprsonic/youtube-transcript](https://packagist.org/packages/suprsonic/youtube-transcript) has the same `TranscriptListFetcher`. On 29 December 2026 the same eight videos, asked from eight of GitHub's machines, gave 8 of 64 transcripts with the free library and 64 of 64 with this one ([the runs](https://github.com/founden-bot/youtube-transcript-php/actions/workflows/measure.yml)). It asks YouTube first, and that part is free.
+
 Made by [Suprsonic](https://suprsonic.ai/?utm_source=transcripts-measured&utm_medium=github), whose paid API is measured beside
 the free tools (`tests/hosted.mjs`). Not affiliated with YouTube or the makers of the tools. MIT license.
